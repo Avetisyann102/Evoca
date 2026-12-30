@@ -15,6 +15,8 @@ export default function Footer() {
             </h1>
 
             <p className="mb-3 text-sm">+374 10 605555</p>
+            <p className="mb-3 text-sm">info@evoca.am</p>
+
             
           </div>
 
