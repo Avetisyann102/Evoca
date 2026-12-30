@@ -99,7 +99,9 @@ export default function Footer() {
 
       </div>
 
-      
+      <div className="bg-[#f5f5f5] px-8 py-6">
+        
+      </div>
 
     </footer>
   );
