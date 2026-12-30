@@ -1,5 +1,6 @@
 import React from 'react';
 import { IoLocationSharp } from "react-icons/io5";
+import { CiCircleQuestion, CiGlobe, CiSearch } from "react-icons/ci";
 
 
 export default function Header() {
