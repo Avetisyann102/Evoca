@@ -90,6 +90,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-6 border-t border-gray-200 pt-6">
+          <p className="text-sm font-semibold">Հետևեք մեզ՝</p>
           </div>
 
       </div>
