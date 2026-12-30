@@ -47,6 +47,7 @@ export default function Header() {
 
         <nav className="flex items-center gap-7 text-[15px] font-bold">
           <a href="/">Վարկեր</a>
+          <a href="/">Քարտեր</a>
           
         </nav>
 
