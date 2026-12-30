@@ -14,6 +14,7 @@ export default function Footer() {
               evoca<span className="text-red-600">.</span>
             </h1>
 
+            <p className="mb-3 text-sm">+374 10 605555</p>
             
           </div>
 
