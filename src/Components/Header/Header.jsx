@@ -10,7 +10,8 @@ export default function Header() {
           <a href="/" className="text-purple-700 border-t-4 border-purple-700 pt-3">Անհատ</a>
           <a href="/">Բիզնես</a>
           <a href="/">Ակնթարթային վճարումներ</a>
-         
+          <a href="/">Մեր մասին</a>
+          
         </div>
 
         
