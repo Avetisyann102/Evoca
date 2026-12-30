@@ -30,7 +30,7 @@ export default function Header() {
             <CiCircleQuestion />
             <CiGlobe />
             <CiSearch />
-            
+            <GoMultiSelect />
           </div>
         </div>
       </div>
