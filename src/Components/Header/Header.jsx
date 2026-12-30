@@ -52,7 +52,7 @@ export default function Header() {
           <a href="/">Հաշիվներ</a>
           <a href="/">Փոխանցումներ</a>
           <a href="/">Արժեթղթեր</a>
-          
+          <a href="/">EvocaSALARY</a>
         </nav>
 
       </div>
