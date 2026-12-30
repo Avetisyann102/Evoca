@@ -77,7 +77,8 @@ export default function Footer() {
               Այլ հղումներ
             </h3>
 
-             </div>
+            <a href="https://www.evoca.am/hy/digital-services-evocaonline-online-banking" className="mb-4 block text-sm hover:text-red-600">EvocaONLINE</a>
+            </div>
 
         </div>
 
