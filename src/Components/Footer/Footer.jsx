@@ -116,7 +116,11 @@ export default function Footer() {
               օգտագործման հնարավոր հետեւանքների համար.
             </p>
 
-            
+            <div className="flex w-[210px] shrink-0 flex-wrap items-center justify-center gap-3">
+
+             
+
+            </div>
 
           </div>
 
