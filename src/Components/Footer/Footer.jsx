@@ -166,7 +166,7 @@ export default function Footer() {
 
           <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-gray-300 pt-4 text-xs text-gray-500">
             <p>1990 - 2026, © ԲՈԼՈՐ ԻՐԱՎՈՒՆՔՆԵՐԸ ՊԱՇՏՊԱՆՎԱԾ ԵՆ</p>
-            
+            <p>Evocabank</p>
           </div>
 
         </div>
