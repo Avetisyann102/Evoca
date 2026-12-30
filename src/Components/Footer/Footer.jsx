@@ -25,7 +25,11 @@ export default function Footer() {
               Evocabank-ը վերահսկվում է Հայաստանի Հանրապետության Կենտրոնական բանկի կողմից
             </p>
 
-            
+            <p className="mb-5 text-xs font-semibold">
+              1990 - 2026, © ԲՈԼՈՐ ԻՐԱՎՈՒՆՔՆԵՐԸ ՊԱՇՏՊԱՆՎԱԾ ԵՆ
+            </p>
+
+              
           </div>
 
           
