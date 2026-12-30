@@ -11,21 +11,13 @@ export default function Footer() {
 
           <div>
             <h1 className="mb-6 text-3xl font-bold text-[#252525]">
-              evoca<span className="text-red-600">.</span>
+               <p>e<span className="text-purple-700">v</span>oca<span>BANK</span></p>
             </h1>
 
-            <p className="mb-3 text-sm">+374 10 605555</p>
-            <p className="mb-3 text-sm">info@evoca.am</p>
+            <p className="mb-3 text-sm text-black">ք. Երևան, 0010, Հանրապետության 44/2</p>
+            <p className="mb-3 text-sm text-black">Evocabank-ը վերահսկվում է Հայաստանի Հանրապետության Կենտրոնական բանկի կողմից</p>
 
-            <p className="mb-5 text-sm leading-6">
-              ք. Երևան, 0010, Հանրապետության 44/2
-            </p>
-
-            <p className="mb-4 text-xs leading-5">
-              Evocabank-ը վերահսկվում է Հայաստանի Հանրապետության Կենտրոնական բանկի կողմից
-            </p>
-
-            <p className="mb-5 text-xs font-semibold">
+            <p className="mb-5 text-sm text-grey-500">
               1990 - 2026, © ԲՈԼՈՐ ԻՐԱՎՈՒՆՔՆԵՐԸ ՊԱՇՏՊԱՆՎԱԾ ԵՆ
             </p>
 
@@ -34,11 +26,6 @@ export default function Footer() {
                 alt="ITA"
                 className="h-25 w-50 object-contain"
               />
-
-            <div className="mt-6 flex items-center gap-4">
-              <p className="font-bold text-blue-800">VISA</p>
-              <p className="font-bold text-red-600">Mastercard</p>
-            </div>
           </div>
 
           <div>
@@ -46,16 +33,16 @@ export default function Footer() {
               Բանկի մասին
             </h3>
 
-            <a href="https://www.evoca.am/hy/general-information-history-key-values" className="mb-4 block text-sm hover:text-red-600">Մեր մասին</a>
-            <a href="https://www.evoca.am/hy/bank-management" className="mb-4 block text-sm hover:text-red-600">Ղեկավարություն</a>
-            <a href="https://www.evoca.am/hy/shareholders" className="mb-4 block text-sm hover:text-red-600">Բաժնետերեր</a>
-            <a href="https://www.evoca.am/hy/auditors-opinion" className="mb-4 block text-sm hover:text-red-600">Հաշվետվություններ</a>
-            <a href="https://www.evoca.am/hy/legal-acts" className="mb-4 block text-sm hover:text-red-600">Իրավական ակտեր</a>
-            <a href="https://www.evoca.am/hy/loans-to-individuals/housing-mortgage-loans-tariffs-terms-of-provision" className="mb-4 block text-sm hover:text-red-600">Սակագներ</a>
-            <a href="https://www.evoca.am/hy/alienated-property" className="mb-4 block text-sm hover:text-red-600">Օտարվող գույք</a>
-            <a href="https://www.evoca.am/hy/construction-companies" className="mb-4 block text-sm hover:text-red-600">Կառուցապատողներ</a>
-            <a href="https://www.evoca.am/hy/partner-car-dealerships" className="mb-4 block text-sm hover:text-red-600">Գործընկեր ավտոսրահներ</a>
-            <a href="https://www.evoca.am/hy/archive-terms-conditions-tariffs" className="mb-4 block text-sm hover:text-red-600">Սակագների արխիվ</a>
+            <a href="https://www.evoca.am/hy/general-information-history-key-values" className="text-black mb-4 block text-sm hover:text-grey-500">Մեր մասին</a>
+            <a href="https://www.evoca.am/hy/bank-management" className="text-black mb-4 block text-sm hover:text-grey-500">Ղեկավարություն</a>
+            <a href="https://www.evoca.am/hy/shareholders" className="text-black mb-4 block text-sm hover:text-grey-500">Բաժնետերեր</a>
+            <a href="https://www.evoca.am/hy/auditors-opinion" className="text-black mb-4 block text-sm hover:text-grey-500">Հաշվետվություններ</a>
+            <a href="https://www.evoca.am/hy/legal-acts" className="text-black mb-4 block text-sm hover:text-grey-500">Իրավական ակտեր</a>
+            <a href="https://www.evoca.am/hy/loans-to-individuals/housing-mortgage-loans-tariffs-terms-of-provision" className="text-black mb-4 block text-sm hover:text-grey-500">Սակագներ</a>
+            <a href="https://www.evoca.am/hy/alienated-property" className="text-black mb-4 block text-sm hover:text-grey-500">Օտարվող գույք</a>
+            <a href="https://www.evoca.am/hy/construction-companies" className="text-black mb-4 block text-sm hover:text-grey-500">Կառուցապատողներ</a>
+            <a href="https://www.evoca.am/hy/partner-car-dealerships" className="text-black mb-4 block text-sm hover:text-grey-500">Գործընկեր ավտոսրահներ</a>
+            <a href="https://www.evoca.am/hy/archive-terms-conditions-tariffs" className="text-black mb-4 block text-sm hover:text-grey-500">Սակագների արխիվ</a>
           </div>
 
           <div>
@@ -63,13 +50,13 @@ export default function Footer() {
               Օգտակար հղումներ
             </h3>
 
-            <a href="https://www.evoca.am/hy/customer-rights" className="mb-4 block text-sm hover:text-red-600">Հաճախորդի իրավունքները (Բողոքի ներկայացման կանոններ)</a>
-            <a href="https://www.evoca.am/hy/customer-residency-criteria" className="mb-4 block text-sm hover:text-red-600">Հաճախորդի ռեզիդենտության չափանիշներ</a>
-            <a href="https://www.evoca.am/hy/regulation" className="mb-4 block text-sm hover:text-red-600">Կարգավորում</a>
-            <a href="https://www.evoca.am/hy/privacy-policy" className="mb-4 block text-sm hover:text-red-600">Գաղտնիության քաղաքականություն</a>
-            <a href="https://www.evoca.am/hy/financial-mediator" className="mb-4 block text-sm hover:text-red-600">Ֆին. հաշտարար</a>
-            <a href="https://www.evoca.am/hy/financial-crime-prevention" className="mb-4 block text-sm hover:text-red-600">Ֆինանսական հանցագործությունների կանխարգելում</a>
-            <a href="https://www.evoca.am/hy/Links-for-the-Banks-Cardholders" className="mb-4 block text-sm hover:text-red-600">Հղումներ Բանկի քարտապանների համար</a>
+            <a href="https://www.evoca.am/hy/customer-rights" className="text-black mb-4 block text-sm hover:text-grey-500">Հաճախորդի իրավունքները (Բողոքի ներկայացման կանոններ)</a>
+            <a href="https://www.evoca.am/hy/customer-residency-criteria" className="text-black mb-4 block text-sm hover:text-grey-500">Հաճախորդի ռեզիդենտության չափանիշներ</a>
+            <a href="https://www.evoca.am/hy/regulation" className="text-black mb-4 block text-sm hover:text-grey-500">Կարգավորում</a>
+            <a href="https://www.evoca.am/hy/privacy-policy" className="text-black mb-4 block text-sm hover:text-grey-500">Գաղտնիության քաղաքականություն</a>
+            <a href="https://www.evoca.am/hy/financial-mediator" className="text-black mb-4 block text-sm hover:text-grey-500">Ֆին. հաշտարար</a>
+            <a href="https://www.evoca.am/hy/financial-crime-prevention" className="text-black mb-4 block text-sm hover:text-grey-500">Ֆինանսական հանցագործությունների կանխարգելում</a>
+            <a href="https://www.evoca.am/hy/Links-for-the-Banks-Cardholders" className="text-black mb-4 block text-sm hover:text-grey-500">Հղումներ Բանկի քարտապանների համար</a>
           </div>
 
           <div>
@@ -77,27 +64,19 @@ export default function Footer() {
               Այլ հղումներ
             </h3>
 
-            <a href="https://www.evoca.am/hy/digital-services-evocaonline-online-banking" className="mb-4 block text-sm hover:text-red-600">EvocaONLINE</a>
-            <a href="https://www.evoca.am/hy/personal-safe-boxes" className="mb-4 block text-sm hover:text-red-600">Պահատուփեր</a>
-            <a href="https://www.evoca.am/hy/frequently-asked-questions" className="mb-4 block text-sm hover:text-red-600">Հաճախ տրվող հարցեր</a>
-            <a href="https://www.evoca.am/hy/announcements" className="mb-4 block text-sm hover:text-red-600">Հայտարարություններ</a>
-            <a href="https://www.evoca.am/hy/evoca-dibrary" className="mb-4 block text-sm hover:text-red-600">Dibrary</a>
-            <a href="https://www.evoca.am/hy/booklets" className="mb-4 block text-sm hover:text-red-600">Բուկլետներ</a>
-            <a href="https://www.evoca.am/hy/contact" className="mb-4 block text-sm hover:text-red-600">Հետադարձ կապ</a>
-            <a href="https://www.evoca.am/hy/site-map" className="mb-4 block text-sm hover:text-red-600">Կայքի քարտեզ</a>
+            <a href="https://www.evoca.am/hy/digital-services-evocaonline-online-banking" className="text-black mb-4 block text-sm hover:text-grey-500">EvocaONLINE</a>
+            <a href="https://www.evoca.am/hy/personal-safe-boxes" className="text-black mb-4 block text-sm hover:text-grey-500">Պահատուփեր</a>
+            <a href="https://www.evoca.am/hy/frequently-asked-questions" className="text-black mb-4 block text-sm hover:text-grey-500">Հաճախ տրվող հարցեր</a>
+            <a href="https://www.evoca.am/hy/announcements" className="text-black mb-4 block text-sm hover:text-grey-500">Հայտարարություններ</a>
+            <a href="https://www.evoca.am/hy/evoca-dibrary" className="text-black mb-4 block text-sm hover:text-grey-500">Dibrary</a>
+            <a href="https://www.evoca.am/hy/booklets" className="text-black mb-4 block text-sm hover:text-grey-500">Բուկլետներ</a>
+            <a href="https://www.evoca.am/hy/contact" className="text-black mb-4 block text-sm hover:text-grey-500">Հետադարձ կապ</a>
+            <a href="https://www.evoca.am/hy/site-map" className="text-black mb-4 block text-sm hover:text-grey-500">Կայքի քարտեզ</a>
           </div>
 
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center gap-6 border-t border-gray-200 pt-6">
-          <p className="text-sm font-semibold">Հետևեք մեզ՝</p>
-          <a href="https://www.facebook.com/evocabank" className="text-sm hover:text-red-600">Facebook</a>
-          <a href="https://www.instagram.com/evocabank/" className="text-sm hover:text-red-600">Instagram</a>
-          <a href="https://www.youtube.com/" className="text-sm hover:text-red-600">YouTube</a>
-          <a href="https://www.linkedin.com/" className="text-sm hover:text-red-600">LinkedIn</a>
         </div>
-
-      </div>
 
       <div className="bg-[#f5f5f5] px-8 py-6">
         <div className="mx-auto max-w-[1400px]">
@@ -164,12 +143,7 @@ export default function Footer() {
 
           </div>
 
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-gray-300 pt-4 text-xs text-gray-500">
-            <p>1990 - 2026, © ԲՈԼՈՐ ԻՐԱՎՈՒՆՔՆԵՐԸ ՊԱՇՏՊԱՆՎԱԾ ԵՆ</p>
-            <p>Evocabank</p>
           </div>
-
-        </div>
       </div>
 
     </footer>
