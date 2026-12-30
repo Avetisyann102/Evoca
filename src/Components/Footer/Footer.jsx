@@ -66,6 +66,7 @@ export default function Footer() {
             <a href="https://www.evoca.am/hy/customer-rights" className="mb-4 block text-sm hover:text-red-600">Հաճախորդի իրավունքները (Բողոքի ներկայացման կանոններ)</a>
             <a href="https://www.evoca.am/hy/customer-residency-criteria" className="mb-4 block text-sm hover:text-red-600">Հաճախորդի ռեզիդենտության չափանիշներ</a>
             <a href="https://www.evoca.am/hy/regulation" className="mb-4 block text-sm hover:text-red-600">Կարգավորում</a>
+            <a href="https://www.evoca.am/hy/privacy-policy" className="mb-4 block text-sm hover:text-red-600">Գաղտնիության քաղաքականություն</a>
             </div>
 
           
