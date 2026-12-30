@@ -6,6 +6,10 @@ export default function Header() {
 
       <div className="h-[60px] flex justify-between items-center px-10 border-b border-gray-200">
 
+        <div className="flex items-center gap-5 text-[13px] font-semibold">
+          
+        </div>
+
         
       </div>
 
