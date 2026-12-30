@@ -46,6 +46,7 @@ export default function Footer() {
               Բանկի մասին
             </h3>
 
+            <a href="https://www.evoca.am/hy/general-information-history-key-values" className="mb-4 block text-sm hover:text-red-600">Մեր մասին</a>
             </div>
 
           
