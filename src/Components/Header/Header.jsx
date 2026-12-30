@@ -11,6 +11,7 @@ export default function Header() {
           <a href="/">Բիզնես</a>
           <a href="/">Ակնթարթային վճարումներ</a>
           <a href="/">Մեր մասին</a>
+          <a href="/">Նորություններ</a>
           
         </div>
 
