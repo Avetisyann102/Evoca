@@ -37,7 +37,7 @@ export default function Footer() {
 
             <div className="mt-6 flex items-center gap-4">
               <p className="font-bold text-blue-800">VISA</p>
-              
+              <p className="font-bold text-red-600">Mastercard</p>
             </div>
           </div>
 
