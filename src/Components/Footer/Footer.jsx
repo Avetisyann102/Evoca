@@ -58,6 +58,9 @@ export default function Footer() {
             <a href="https://www.evoca.am/hy/archive-terms-conditions-tariffs" className="mb-4 block text-sm hover:text-red-600">Սակագների արխիվ</a>
           </div>
 
+          <div>
+            </div>
+
           
 
         </div>
