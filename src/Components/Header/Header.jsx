@@ -16,7 +16,13 @@ export default function Header() {
           <a href="/">Կարիերա</a>
         </div>
 
-        
+        <div className="flex items-center gap-8 text-[13px] font-semibold">
+          <div className="flex items-center gap-2 text-purple-700 cursor-pointer">
+            
+          </div>
+
+          
+        </div>
       </div>
 
       
