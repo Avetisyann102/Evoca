@@ -21,6 +21,10 @@ export default function Header() {
             Առցանց հայտեր <IoIosArrowDown />
           </div>
 
+          <div className="flex items-center gap-2 text-purple-700 cursor-pointer">
+            
+          </div>
+
           
         </div>
       </div>
