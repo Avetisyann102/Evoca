@@ -21,6 +21,10 @@ export default function Footer() {
               ք. Երևան, 0010, Հանրապետության 44/2
             </p>
 
+            <p className="mb-4 text-xs leading-5">
+              Evocabank-ը վերահսկվում է Հայաստանի Հանրապետության Կենտրոնական բանկի կողմից
+            </p>
+
             
           </div>
 
