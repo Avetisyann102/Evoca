@@ -42,8 +42,13 @@ export default function Footer() {
           </div>
 
           <div>
-            
-          </div>
+            <h3 className="mb-6 text-base font-bold text-[#252525]">
+              Բանկի մասին
+            </h3>
+
+            </div>
+
+          
 
         </div>
 
