@@ -79,6 +79,7 @@ export default function Footer() {
 
             <a href="https://www.evoca.am/hy/digital-services-evocaonline-online-banking" className="mb-4 block text-sm hover:text-red-600">EvocaONLINE</a>
             <a href="https://www.evoca.am/hy/personal-safe-boxes" className="mb-4 block text-sm hover:text-red-600">Պահատուփեր</a>
+            <a href="https://www.evoca.am/hy/frequently-asked-questions" className="mb-4 block text-sm hover:text-red-600">Հաճախ տրվող հարցեր</a>
             </div>
 
         </div>
