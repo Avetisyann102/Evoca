@@ -93,6 +93,7 @@ export default function Footer() {
           <p className="text-sm font-semibold">Հետևեք մեզ՝</p>
           <a href="https://www.facebook.com/evocabank" className="text-sm hover:text-red-600">Facebook</a>
           <a href="https://www.instagram.com/evocabank/" className="text-sm hover:text-red-600">Instagram</a>
+          <a href="https://www.youtube.com/" className="text-sm hover:text-red-600">YouTube</a>
           </div>
 
       </div>
