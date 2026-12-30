@@ -29,7 +29,8 @@ export default function Header() {
             <IoLocationSharp />
             <CiCircleQuestion />
             <CiGlobe />
-           
+            <CiSearch />
+            
           </div>
         </div>
       </div>
