@@ -56,7 +56,7 @@ export default function Header() {
         </nav>
 
         <button className="bg-purple-700 hover:bg-purple-800 text-white font-bold px-6 py-3 rounded-full">
-          
+          EvocaONLINE
         </button>
 
       </div>
