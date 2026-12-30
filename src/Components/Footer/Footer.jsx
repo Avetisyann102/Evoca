@@ -91,6 +91,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-wrap items-center gap-6 border-t border-gray-200 pt-6">
           <p className="text-sm font-semibold">Հետևեք մեզ՝</p>
+          <a href="https://www.facebook.com/evocabank" className="text-sm hover:text-red-600">Facebook</a>
           </div>
 
       </div>
