@@ -9,7 +9,8 @@ export default function Header() {
         <div className="flex items-center gap-5 text-[13px] font-semibold">
           <a href="/" className="text-purple-700 border-t-4 border-purple-700 pt-3">Անհատ</a>
           <a href="/">Բիզնես</a>
-          
+          <a href="/">Ակնթարթային վճարումներ</a>
+         
         </div>
 
         
