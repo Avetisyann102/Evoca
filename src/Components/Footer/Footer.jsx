@@ -83,6 +83,7 @@ export default function Footer() {
             <a href="https://www.evoca.am/hy/announcements" className="mb-4 block text-sm hover:text-red-600">Հայտարարություններ</a>
             <a href="https://www.evoca.am/hy/evoca-dibrary" className="mb-4 block text-sm hover:text-red-600">Dibrary</a>
             <a href="https://www.evoca.am/hy/booklets" className="mb-4 block text-sm hover:text-red-600">Բուկլետներ</a>
+            <a href="https://www.evoca.am/hy/contact" className="mb-4 block text-sm hover:text-red-600">Հետադարձ կապ</a>
             </div>
 
         </div>
