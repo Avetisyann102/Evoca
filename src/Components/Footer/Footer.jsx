@@ -10,6 +10,10 @@ export default function Footer() {
         <div className="grid grid-cols-4 gap-10">
 
           <div>
+            <h1 className="mb-6 text-3xl font-bold text-[#252525]">
+              evoca<span className="text-red-600">.</span>
+            </h1>
+
             
           </div>
 
