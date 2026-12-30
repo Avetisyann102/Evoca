@@ -47,12 +47,7 @@ export default function Header() {
 
         <nav className="flex items-center gap-7 text-[15px] font-bold">
           <a href="/">Վարկեր</a>
-          <a href="/">Քարտեր</a>
-          <a href="/">Ավանդներ</a>
-          <a href="/">Հաշիվներ</a>
-          <a href="/">Փոխանցումներ</a>
-          <a href="/">Արժեթղթեր</a>
-          <a href="/">EvocaSALARY</a>
+          
         </nav>
 
       </div>
