@@ -41,7 +41,12 @@ export default function Header() {
 
       <div className="h-23.75 flex items-center justify-between px-12">
 
+        <div className="text-[38px] font-bold tracking-tight">
+            
+        </div>
+
         
+
       </div>
     </header>
   );
