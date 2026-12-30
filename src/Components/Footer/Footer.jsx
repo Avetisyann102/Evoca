@@ -72,7 +72,8 @@ export default function Footer() {
             <a href="https://www.evoca.am/hy/Links-for-the-Banks-Cardholders" className="mb-4 block text-sm hover:text-red-600">Հղումներ Բանկի քարտապանների համար</a>
           </div>
 
-          
+          <div>
+            </div>
 
         </div>
 
