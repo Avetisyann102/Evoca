@@ -13,7 +13,7 @@ export default function Header() {
           <a href="/">Մեր մասին</a>
           <a href="/">Նորություններ</a>
           <a href="/">Բլոգ</a>
-          
+          <a href="/">Կարիերա</a>
         </div>
 
         
