@@ -130,6 +130,12 @@ export default function Footer() {
                 className="h-7 w-10 object-contain"
               />
 
+              <img
+                src="https://www.evoca.am/img/temp/partners/partner-6.png"
+                alt="Partner 3"
+                className="h-7 w-10 object-contain"
+              />
+
               
 
             </div>
