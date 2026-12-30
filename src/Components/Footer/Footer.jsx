@@ -35,7 +35,9 @@ export default function Footer() {
                 className="h-25 w-50 object-contain"
               />
 
-            
+            <div className="mt-6 flex items-center gap-4">
+              
+            </div>
           </div>
 
           
