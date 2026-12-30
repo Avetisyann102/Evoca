@@ -11,13 +11,13 @@ export default function Header() {
       <div className="h-15 flex justify-between items-center px-10 border-b border-gray-200">
 
         <div className="flex items-center gap-5 text-[13px] font-semibold">
-          <a href="/" className="text-purple-700 border-t-4 border-purple-700 pt-3">Անհատ</a>
-          <a href="/">Բիզնես</a>
-          <a href="/">Ակնթարթային վճարումներ</a>
-          <a href="/">Մեր մասին</a>
-          <a href="/">Նորություններ</a>
-          <a href="/">Բլոգ</a>
-          <a href="/">Կարիերա</a>
+          <a href="/" className="text-purple-700">Անհատ</a>
+          <a href="/" className="hover:text-gray-500">Բիզնես</a>
+          <a href="/" className="hover:text-gray-500">Ակնթարթային վճարումներ</a>
+          <a href="/" className="hover:text-gray-500">Մեր մասին</a>
+          <a href="/" className="hover:text-gray-500">Նորություններ</a>
+          <a href="/" className="hover:text-gray-500">Բլոգ</a>
+          <a href="/" className="hover:text-gray-500">Կարիերա</a>
         </div>
 
         <div className="flex items-center gap-8 text-[13px] font-semibold">
@@ -46,13 +46,13 @@ export default function Header() {
         </div>
 
         <nav className="flex items-center gap-7 text-[15px] font-bold">
-          <a href="/">Վարկեր</a>
-          <a href="/">Քարտեր</a>
-          <a href="/">Ավանդներ</a>
-          <a href="/">Հաշիվներ</a>
-          <a href="/">Փոխանցումներ</a>
-          <a href="/">Արժեթղթեր</a>
-          <a href="/">EvocaSALARY</a>
+          <a href="/" className="hover:text-purple-700">Վարկեր</a>
+          <a href="/" className="hover:text-purple-700">Քարտեր</a>
+          <a href="/" className="hover:text-purple-700">Ավանդներ</a>
+          <a href="/" className="hover:text-purple-700">Հաշիվներ</a>
+          <a href="/" className="hover:text-purple-700">Փոխանցումներ</a>
+          <a href="/" className="hover:text-purple-700">Արժեթղթեր</a>
+          <a href="/" className="hover:text-purple-700">EvocaSALARY</a>
         </nav>
 
         <button className="bg-purple-700 hover:bg-purple-800 text-white font-bold px-6 py-3 rounded-full">
