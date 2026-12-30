@@ -102,6 +102,12 @@ export default function Footer() {
       <div className="bg-[#f5f5f5] px-8 py-6">
         <div className="mx-auto max-w-[1400px]">
 
+          <div className="flex items-center justify-between gap-8">
+
+            
+
+          </div>
+
           
 
         </div>
