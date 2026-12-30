@@ -29,7 +29,13 @@ export default function Footer() {
               1990 - 2026, © ԲՈԼՈՐ ԻՐԱՎՈՒՆՔՆԵՐԸ ՊԱՇՏՊԱՆՎԱԾ ԵՆ
             </p>
 
-              
+              <img
+                src="https://www.evoca.am/img/temp/ita-logo.svg"
+                alt="ITA"
+                className="h-25 w-50 object-contain"
+              />
+
+            
           </div>
 
           
