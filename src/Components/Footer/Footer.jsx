@@ -54,7 +54,8 @@ export default function Footer() {
             <a href="https://www.evoca.am/hy/loans-to-individuals/housing-mortgage-loans-tariffs-terms-of-provision" className="mb-4 block text-sm hover:text-red-600">Սակագներ</a>
             <a href="https://www.evoca.am/hy/alienated-property" className="mb-4 block text-sm hover:text-red-600">Օտարվող գույք</a>
             <a href="https://www.evoca.am/hy/construction-companies" className="mb-4 block text-sm hover:text-red-600">Կառուցապատողներ</a>
-            </div>
+            <a href="https://www.evoca.am/hy/partner-car-dealerships" className="mb-4 block text-sm hover:text-red-600">Գործընկեր ավտոսրահներ</a>
+             </div>
 
           
 
