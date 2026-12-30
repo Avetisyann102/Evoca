@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="w-full flex flex-col bg-white">
 
-      <div className="h-[60px] flex justify-between items-center px-10 border-b border-gray-200">
+      <div className="h-15 flex justify-between items-center px-10 border-b border-gray-200">
 
         <div className="flex items-center gap-5 text-[13px] font-semibold">
           <a href="/" className="text-purple-700 border-t-4 border-purple-700 pt-3">Անհատ</a>
@@ -39,7 +39,10 @@ export default function Header() {
         </div>
       </div>
 
-      
+      <div className="h-23.75 flex items-center justify-between px-12">
+
+        
+      </div>
     </header>
   );
 }
