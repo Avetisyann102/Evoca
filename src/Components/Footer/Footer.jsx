@@ -17,6 +17,10 @@ export default function Footer() {
             <p className="mb-3 text-sm">+374 10 605555</p>
             <p className="mb-3 text-sm">info@evoca.am</p>
 
+            <p className="mb-5 text-sm leading-6">
+              ք. Երևան, 0010, Հանրապետության 44/2
+            </p>
+
             
           </div>
 
