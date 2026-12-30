@@ -118,7 +118,13 @@ export default function Footer() {
 
             <div className="flex w-[210px] shrink-0 flex-wrap items-center justify-center gap-3">
 
-             
+              <img
+                src="https://www.evoca.am/img/temp/partners/partner-1.png"
+                alt="Partner 1"
+                className="h-7 w-10 object-contain"
+              />
+
+              
 
             </div>
 
