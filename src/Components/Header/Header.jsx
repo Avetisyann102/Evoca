@@ -50,6 +50,7 @@ export default function Header() {
           <a href="/">Քարտեր</a>
           <a href="/">Ավանդներ</a>
           <a href="/">Հաշիվներ</a>
+          <a href="/">Փոխանցումներ</a>
           
         </nav>
 
