@@ -100,7 +100,11 @@ export default function Footer() {
       </div>
 
       <div className="bg-[#f5f5f5] px-8 py-6">
-        
+        <div className="mx-auto max-w-[1400px]">
+
+          
+
+        </div>
       </div>
 
     </footer>
